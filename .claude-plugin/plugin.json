@@ -1,6 +1,6 @@
 {
   "name": "fastlane-skill",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Claude Code skills for iOS/macOS app automation with Fastlane",
   "author": {
     "name": "greenstevester"
